@@ -1,0 +1,189 @@
+/* Banner */
+.banner {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.banner .contenedorMensajes{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    background-image: url(../assets/fondo-estrellas.png);
+    background-repeat: repeat;
+}
+
+.contenedorMensajes p.mensajeSecundario {
+    font-size: 25px;
+    color: green;
+    font-weight: bold;
+    margin-bottom: 100px;
+    text-transform: uppercase;
+}
+
+.contenedorMensajes p.mensajePrincipal {
+    font-size: 60px;
+}
+
+.banner .imagenBanner{
+    width: 60vw;
+}
+
+/*Titulo Secundario => <h2>*/
+.tituloSecundario {
+    font-size: 40px;
+    text-align: center;
+    padding: 20px;
+    color: green;
+}
+
+/*Sección Nuestros Resultados*/
+.seccionResultados, .seccionHistorias, .seccionAyudar, .seccionActividades {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+table {
+  width: 500px;
+  border-collapse: collapse;
+  text-align: left;
+  margin: 50px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  background-color: white;
+}
+
+tr:hover {
+  background-color: #f8fdf8;
+}
+
+td {
+  padding: 20px;
+  border-bottom: 1px solid #e6e6e6;
+  font-weight: bold;
+  text-align: center;
+  font-size: 25px;
+}
+
+.iconoTabla {
+  width: 50px;
+  height: 50px;
+}
+
+td.columna3 {
+  color: green;
+}
+
+/*Sección Nuestras Historias*/
+.seccionHistorias {
+    background-image: url(../assets/fondo-estrellas.png);
+    
+}
+.contenedorHistoria {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 2px dotted black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 50px;
+    background-color: #e7f5e7;
+}
+
+.contenedorHistoria .historia{
+    width: 40vw;
+    padding: 10px 10px 10px 100px;
+}
+
+.contenedorHistoria .videoHistoria {
+    height: 500px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+.historia p {
+    font-size: 20px;
+    text-align: justify;
+    line-height: 2;
+    text-indent: 50px;
+    font-weight: bold;
+}
+
+.historia p .nombres {
+    color: green;
+}
+
+/*Sección Cómo Ayudo*/
+.contenedorVoluntarios {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    padding: 40px 0;
+}
+
+.contenedorVoluntarios .informacionVoluntarios{
+    font-size: 20px;
+    line-height: 2;
+}
+
+.contenedorVoluntarios .informacionVoluntarios ul{
+    list-style-type: circle;
+}
+
+.voluntarios {
+    width: 700px;
+    height: 400px;
+    border-radius: 10px;
+}
+
+/*Sección Qué Hacemos*/
+.contenedorActividades {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    width: 100%;
+}
+
+.contenedorActividades article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contenedorActividades article h3 {
+    padding: 10px;
+}
+
+.imagenActividades {
+    width: 300px;
+    height: 300px;
+}
+
+/* .divPadre{
+    position: relative;
+    height: 400px;
+    width: 100%;
+    border: 1px solid green;
+    overflow: scroll;
+}
+
+.cuadrado{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    margin-bottom: 20px;
+}
+
+.movimiento{
+    position: absolute;
+    left: 200px;
+    bottom: 200px;
+} */

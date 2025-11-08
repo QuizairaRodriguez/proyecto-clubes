@@ -1,0 +1,80 @@
+main{
+    background-color: #f8fdf8
+}
+
+.parrafo {
+    text-align: center;
+    font-size: 30px;
+}
+
+.formulario {
+    padding: 20px;
+    width: 50vw;
+    margin: 20px auto;
+    background-color: darkgray;
+    /* background-image: url(../assets/fondo-historia.jpg); */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.formulario fieldset {
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+.formulario fieldset legend, .formulario label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.formulario .inputFormulario {
+    display: block;
+    width: 100%;
+    height: 30px;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+textarea {
+    height: 200px;
+    width: 100%;
+    resize: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.botones{
+    height: 100px;
+    margin-top: 20px;
+}
+
+.botones .btn{
+    height: 40px;
+    width: 80px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* @media(max-width: 700px){
+    .formulario label {
+        color: blueviolet;
+    }
+} */
+
+@media(min-width: 768px){
+    .formulario {
+        background-color: aqua;
+    }
+}
+
+@media(min-width: 992px){
+    .parrafo {
+        text-align: left;
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,70 @@
+.contenedorPrincipal{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    background-image: url(../assets/fondo-confeti.jpg);
+}
+
+.parrafo {
+    text-align: center;
+    font-size: 25px;
+    margin: 0 50px;
+    font-weight: bold;
+}
+
+.imagenPrincipal{
+    width: 50vw;
+    border-radius: 40%;
+}
+
+/*Titulo Secundario => <h2>*/
+.tituloSecundario {
+    font-size: 40px;
+    text-align: center;
+    padding: 20px;
+    color: green;
+}
+
+.seccionMision, .seccionVision, .seccionValores {
+    padding: 50px;
+}
+
+.seccionMision p, .seccionVision p {
+    text-align: justify;
+    font-size: 30px;
+    margin: 0 50px;
+    font-weight: bold;
+}
+
+.seccionValores{
+    background-image: url(../assets/fondo-estrellas.png);
+    margin-bottom: 50px;
+}
+
+.contenedorValores {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contenedorValores .imagenValores {
+    width: 700px;
+    height: 400px;
+}
+
+.contenedorValores ul {
+    list-style-type: circle;
+}
+
+.contenedorValores ul li {
+    text-align: justify;
+    font-size: 30px;
+    margin: 0 50px;
+    font-weight: bold;
+    line-height: 2;
+}
+
+.contenedorValores ul li span {
+    color: green;
+}
